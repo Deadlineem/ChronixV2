@@ -72,8 +72,6 @@ namespace YimMenu
 		FontCfg.MergeMode = true;
 		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "arial.ttf").string().c_str(), size, &FontCfg, GetGlyphRangesCyrillicOnly());
 		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "meiryo.ttc").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesJapanese());
-		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "msyh.ttc").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesChineseSimplifiedCommon());
-		io.Fonts->AddFontFromFileTTF((std::filesystem::path(std::getenv("SYSTEMROOT")) / "Fonts" / "malgun.ttf").string().c_str(), size, &FontCfg, io.Fonts->GetGlyphRangesKorean());
 
 		io.Fonts->Build();
 
@@ -83,7 +81,7 @@ namespace YimMenu
 	void Menu::SetupFonts()
 	{
 		auto& IO = ImGui::GetIO();
-		auto file_path = std::filesystem::path(std::getenv("appdata")) / "YimMenuV2" / "imgui.ini";
+		auto file_path = std::filesystem::path(std::getenv("appdata")) / "ChronixV2" / "imgui.ini";
 		static auto path = file_path.string();
 		IO.IniFilename = path.c_str();
 		IO.LogFilename = NULL;
